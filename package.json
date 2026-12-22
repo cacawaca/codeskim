@@ -1,0 +1,38 @@
+{
+  "name": "codeskim",
+  "version": "0.1.0",
+  "description": "Print the outline of a code file (classes, functions, signatures, line numbers) instead of the whole file, to save tokens.",
+  "type": "module",
+  "bin": {
+    "codeskim": "bin/codeskim.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "cli",
+    "tokens",
+    "context",
+    "outline",
+    "code-skeleton",
+    "coding-agent",
+    "claude-code",
+    "ast"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/codeskim.git"
+  }
+}
